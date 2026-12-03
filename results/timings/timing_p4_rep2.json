@@ -1,0 +1,18 @@
+{
+  "cores": 4,
+  "repeat": 2,
+  "slurm_job_id": "121674",
+  "slurm_array_job_id": "121665",
+  "node": "gl3036.arc-ts.umich.edu",
+  "total_draws": 100000000,
+  "n_chunks": 640,
+  "n_counties": 83,
+  "t_read": 0.4239520989358425,
+  "t_filter": 0.04249750263988972,
+  "t_simulate": 58.06138155050576,
+  "t_combine": 2.1676756646484137,
+  "t_total": 60.69551221653819,
+  "mean": 77.42049104030741,
+  "ci_low": 77.02221903781042,
+  "ci_high": 77.818714610494
+}

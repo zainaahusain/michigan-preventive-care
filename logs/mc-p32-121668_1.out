@@ -1,0 +1,8 @@
+Job ID: 122043  Array job: 121668  Task: 1
+Node: gl3442.arc-ts.umich.edu
+CPU: Intel(R) Xeon(R) Gold 6254 CPU @ 3.10GHz
+Cores requested: 32
+cores=32 repeat=1 counties=83
+mean=77.4205  95% interval=[77.0222, 77.8187]
+read=0.38s filter=0.04s simulate=6.64s combine=1.93s total=8.99s
+Done.

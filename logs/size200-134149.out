@@ -1,0 +1,3 @@
+cores=1 repeat=1 counties=83
+mean=77.4205  95% interval=[77.0222, 77.8188]
+read=0.42s filter=0.04s simulate=429.64s combine=4.03s total=434.13s
